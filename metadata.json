@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Student Marketplace",
+  "description": "A secure book exchange and marketplace platform for verified students.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
